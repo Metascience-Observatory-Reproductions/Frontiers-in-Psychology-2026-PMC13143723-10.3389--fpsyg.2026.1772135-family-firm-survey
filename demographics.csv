@@ -1,0 +1,454 @@
+row,Gender,Age,Education,Role in Family Business
+2,Male,18–30,Undergraduate,Employed
+3,Female,41-50,Undergraduate,Uninvolved
+4,Male,31–40,Graduate+,Employed
+5,Male,31–40,Graduate+,Employed
+6,Male,31–40,Undergraduate,Employed
+7,Female,31–40,Undergraduate,Student
+8,Male,31–40,Undergraduate,Employed
+9,Male,18–30,Graduate+,Student
+10,Male,31–40,Undergraduate,Employed
+11,Female,18–30,Undergraduate,Employed
+12,Male,Over 50,Undergraduate,Uninvolved
+13,Male,31–40,Undergraduate,Student
+14,Male,18–30,Undergraduate,Student
+15,Male,41-50,Undergraduate,Uninvolved
+16,Female,41-50,Undergraduate,Uninvolved
+17,Male,41-50,Undergraduate,Student
+18,Female,18–30,Undergraduate,Student
+19,Female,Over 50,Undergraduate,Student
+20,Female,41-50,Undergraduate,Student
+21,Male,31–40,Undergraduate,Student
+22,Female,41-50,High School,Student
+23,Male,41-50,Undergraduate,Employed
+24,Female,41-50,Undergraduate,Uninvolved
+25,Female,18–30,High School,Uninvolved
+26,Female,18–30,Graduate+,Employed
+27,Female,41-50,Undergraduate,Student
+28,Female,18–30,Graduate+,Employed
+29,Female,18–30,Undergraduate,Employed
+30,Female,31–40,Graduate+,Student
+31,Female,41-50,Graduate+,Employed
+32,Male,31–40,Undergraduate,Student
+33,Male,31–40,Undergraduate,Student
+34,Female,18–30,Undergraduate,Employed
+35,Female,31–40,Undergraduate,Employed
+36,Female,41-50,Graduate+,Employed
+37,Male,18–30,Graduate+,Student
+38,Female,31–40,Graduate+,Other
+39,Male,41-50,Undergraduate,Student
+40,Male,31–40,Graduate+,Employed
+41,Male,31–40,Graduate+,Student
+42,Male,31–40,Undergraduate,Employed
+43,Male,18–30,High School,Student
+44,Female,18–30,Graduate+,Employed
+45,Female,41-50,Undergraduate,Student
+46,Female,41-50,Graduate+,Employed
+47,Female,41-50,Undergraduate,Other
+48,Female,41-50,Graduate+,Employed
+49,Male,31–40,Undergraduate,Student
+50,Female,31–40,Undergraduate,Uninvolved
+51,Female,31–40,Undergraduate,Employed
+52,Male,31–40,Graduate+,Uninvolved
+53,Female,31–40,Graduate+,Student
+54,Male,31–40,Undergraduate,Employed
+55,Female,41-50,Undergraduate,Employed
+56,Male,18–30,Graduate+,Student
+57,Female,18–30,Undergraduate,Employed
+58,Female,18–30,Graduate+,Employed
+59,Male,31–40,Undergraduate,Employed
+60,Male,Over 50,Undergraduate,Student
+61,Male,31–40,Undergraduate,Employed
+62,Male,31–40,Undergraduate,Uninvolved
+63,Male,18–30,Graduate+,Other
+64,Male,31–40,Undergraduate,Other
+65,Male,Over 50,Undergraduate,Student
+66,Male,Over 50,Graduate+,Employed
+67,Female,41-50,Undergraduate,Student
+68,Female,18–30,Undergraduate,Employed
+69,Male,18–30,Graduate+,Employed
+70,Female,31–40,Undergraduate,Employed
+71,Female,31–40,Undergraduate,Employed
+72,Female,18–30,Graduate+,Student
+73,Female,31–40,Undergraduate,Student
+74,Male,18–30,Undergraduate,Employed
+75,Female,18–30,Undergraduate,Employed
+76,Male,31–40,Graduate+,Other
+77,Female,31–40,Undergraduate,Employed
+78,Female,31–40,Undergraduate,Employed
+79,Female,31–40,Graduate+,Employed
+80,Male,41-50,Graduate+,Student
+81,Female,31–40,Undergraduate,Student
+82,Male,18–30,Undergraduate,Employed
+83,Female,31–40,Undergraduate,Employed
+84,Male,18–30,Graduate+,Student
+85,Female,31–40,High School,Student
+86,Male,18–30,Undergraduate,Employed
+87,Male,Over 50,Graduate+,Other
+88,Female,41-50,Graduate+,Employed
+89,Male,41-50,Undergraduate,Employed
+90,Female,31–40,Graduate+,Uninvolved
+91,Female,31–40,Undergraduate,Employed
+92,Female,18–30,Graduate+,Student
+93,Female,18–30,Undergraduate,Employed
+94,Female,18–30,Undergraduate,Employed
+95,Female,31–40,Graduate+,Other
+96,Female,31–40,Undergraduate,Employed
+97,Female,31–40,Undergraduate,Uninvolved
+98,Female,18–30,Graduate+,Employed
+99,Female,41-50,Graduate+,Employed
+100,Female,31–40,Undergraduate,Employed
+101,Male,31–40,Graduate+,Student
+102,Male,31–40,Undergraduate,Employed
+103,Female,31–40,Undergraduate,Uninvolved
+104,Female,18–30,Undergraduate,Employed
+105,Female,18–30,Undergraduate,Other
+106,Female,31–40,Graduate+,Employed
+107,Female,Over 50,Undergraduate,Uninvolved
+108,Female,18–30,Undergraduate,Student
+109,Female,Over 50,Undergraduate,Student
+110,Female,Over 50,Graduate+,Student
+111,Male,41-50,Undergraduate,Student
+112,Female,31–40,Undergraduate,Student
+113,Male,31–40,Undergraduate,Employed
+114,Female,18–30,Undergraduate,Employed
+115,Female,31–40,High School,Uninvolved
+116,Male,31–40,Graduate+,Student
+117,Female,18–30,Graduate+,Student
+118,Male,31–40,Undergraduate,Employed
+119,Female,18–30,Graduate+,Employed
+120,Female,31–40,Graduate+,Employed
+121,Male,31–40,Graduate+,Student
+122,Female,Over 50,Undergraduate,Employed
+123,Male,18–30,Undergraduate,Employed
+124,Female,31–40,Undergraduate,Employed
+125,Male,31–40,Undergraduate,Employed
+126,Male,41-50,Graduate+,Employed
+127,Female,31–40,Graduate+,Employed
+128,Female,18–30,Graduate+,Student
+129,Male,18–30,Undergraduate,Employed
+130,Female,31–40,Undergraduate,Employed
+131,Female,Over 50,Graduate+,Employed
+132,Female,31–40,Graduate+,Employed
+133,Male,41-50,Undergraduate,Employed
+134,Male,31–40,Graduate+,Employed
+135,Male,18–30,Graduate+,Student
+136,Male,31–40,Undergraduate,Employed
+137,Male,31–40,Undergraduate,Student
+138,Male,31–40,Undergraduate,Uninvolved
+139,Male,41-50,High School,Student
+140,Male,18–30,Undergraduate,Employed
+141,Male,41-50,Graduate+,Employed
+142,Female,41-50,High School,Employed
+143,Male,18–30,Undergraduate,Employed
+144,Female,18–30,Undergraduate,Other
+145,Female,18–30,Undergraduate,Employed
+146,Female,Over 50,Graduate+,Employed
+147,Male,18–30,Undergraduate,Student
+148,Male,31–40,Undergraduate,Student
+149,Male,18–30,Graduate+,Employed
+150,Male,18–30,Undergraduate,Employed
+151,Female,41-50,Undergraduate,Employed
+152,Male,Over 50,Undergraduate,Employed
+153,Male,41-50,Undergraduate,Employed
+154,Male,18–30,Undergraduate,Employed
+155,Male,18–30,Undergraduate,Employed
+156,Male,31–40,Undergraduate,Employed
+157,Female,31–40,Graduate+,Employed
+158,Male,41-50,Undergraduate,Employed
+159,Female,31–40,Undergraduate,Employed
+160,Male,41-50,Undergraduate,Student
+161,Female,18–30,High School,Student
+162,Male,18–30,Graduate+,Employed
+163,Male,31–40,Undergraduate,Employed
+164,Female,41-50,Graduate+,Employed
+165,Female,41-50,Undergraduate,Student
+166,Female,31–40,Undergraduate,Student
+167,Male,18–30,High School,Employed
+168,Female,31–40,Graduate+,Uninvolved
+169,Male,18–30,Undergraduate,Employed
+170,Male,41-50,Undergraduate,Employed
+171,Female,41-50,High School,Student
+172,Female,31–40,Graduate+,Uninvolved
+173,Male,31–40,Undergraduate,Student
+174,Male,31–40,Graduate+,Student
+175,Female,18–30,Undergraduate,Employed
+176,Female,41-50,Undergraduate,Student
+177,Female,31–40,High School,Employed
+178,Male,41-50,Undergraduate,Uninvolved
+179,Male,18–30,Undergraduate,Employed
+180,Male,41-50,High School,Student
+181,Male,18–30,Graduate+,Employed
+182,Male,Over 50,Undergraduate,Student
+183,Male,41-50,Undergraduate,Employed
+184,Female,18–30,Undergraduate,Student
+185,Male,18–30,Undergraduate,Employed
+186,Male,41-50,Undergraduate,Employed
+187,Male,41-50,Undergraduate,Employed
+188,Female,31–40,Undergraduate,Employed
+189,Male,31–40,Graduate+,Uninvolved
+190,Male,31–40,Graduate+,Employed
+191,Female,18–30,Undergraduate,Other
+192,Male,18–30,Undergraduate,Employed
+193,Male,31–40,Undergraduate,Employed
+194,Male,31–40,Undergraduate,Student
+195,Male,31–40,High School,Student
+196,Male,31–40,Undergraduate,Employed
+197,Female,18–30,Graduate+,Employed
+198,Female,31–40,Graduate+,Student
+199,Female,18–30,High School,Employed
+200,Male,31–40,Undergraduate,Other
+201,Male,31–40,Undergraduate,Other
+202,Male,41-50,Graduate+,Student
+203,Female,18–30,High School,Employed
+204,Male,18–30,Undergraduate,Student
+205,Male,18–30,Graduate+,Employed
+206,Female,31–40,Undergraduate,Employed
+207,Male,31–40,Graduate+,Employed
+208,Female,18–30,Undergraduate,Employed
+209,Female,18–30,High School,Uninvolved
+210,Female,31–40,Undergraduate,Student
+211,Male,18–30,Graduate+,Student
+212,Male,41-50,Graduate+,Employed
+213,Male,31–40,Graduate+,Employed
+214,Male,18–30,Undergraduate,Employed
+215,Male,18–30,Graduate+,Other
+216,Male,41-50,Undergraduate,Employed
+217,Male,18–30,Undergraduate,Uninvolved
+218,Female,18–30,Graduate+,Employed
+219,Male,41-50,High School,Employed
+220,Female,41-50,High School,Student
+221,Male,41-50,Undergraduate,Employed
+222,Male,31–40,High School,Uninvolved
+223,Male,18–30,Undergraduate,Uninvolved
+224,Female,18–30,Undergraduate,Employed
+225,Female,31–40,Undergraduate,Employed
+226,Female,31–40,Graduate+,Employed
+227,Female,31–40,Graduate+,Uninvolved
+228,Male,41-50,Undergraduate,Employed
+229,Female,18–30,Undergraduate,Student
+230,Male,31–40,Undergraduate,Student
+231,Male,Over 50,Undergraduate,Student
+232,Female,31–40,Undergraduate,Employed
+233,Female,18–30,Undergraduate,Student
+234,Female,18–30,Undergraduate,Uninvolved
+235,Female,18–30,Undergraduate,Employed
+236,Female,31–40,Undergraduate,Employed
+237,Female,31–40,Undergraduate,Other
+238,Female,31–40,Graduate+,Employed
+239,Female,41-50,Graduate+,Uninvolved
+240,Male,18–30,Undergraduate,Employed
+241,Female,18–30,Graduate+,Employed
+242,Female,41-50,Undergraduate,Uninvolved
+243,Male,18–30,Graduate+,Employed
+244,Female,41-50,Graduate+,Employed
+245,Male,Over 50,Undergraduate,Employed
+246,Male,41-50,High School,Employed
+247,Female,Over 50,Undergraduate,Employed
+248,Male,41-50,Undergraduate,Employed
+249,Male,31–40,Undergraduate,Other
+250,Male,41-50,Undergraduate,Employed
+251,Male,18–30,Undergraduate,Student
+252,Female,31–40,Graduate+,Employed
+253,Male,41-50,Graduate+,Student
+254,Female,31–40,Undergraduate,Employed
+255,Male,31–40,Undergraduate,Other
+256,Male,31–40,Undergraduate,Employed
+257,Male,31–40,High School,Employed
+258,Male,31–40,Graduate+,Employed
+259,Female,31–40,Undergraduate,Employed
+260,Female,41-50,Undergraduate,Employed
+261,Male,Over 50,Undergraduate,Employed
+262,Male,18–30,Undergraduate,Student
+263,Female,41-50,Graduate+,Employed
+264,Male,41-50,Graduate+,Employed
+265,Male,31–40,Undergraduate,Student
+266,Male,31–40,High School,Student
+267,Female,18–30,Undergraduate,Employed
+268,Female,18–30,Graduate+,Employed
+269,Female,31–40,Graduate+,Employed
+270,Male,18–30,Undergraduate,Student
+271,Male,31–40,Undergraduate,Student
+272,Female,18–30,Graduate+,Employed
+273,Female,41-50,Undergraduate,Student
+274,Female,41-50,Graduate+,Student
+275,Female,31–40,Undergraduate,Employed
+276,Male,31–40,Undergraduate,Uninvolved
+277,Female,18–30,Undergraduate,Employed
+278,Male,41-50,High School,Employed
+279,Female,31–40,Undergraduate,Employed
+280,Male,18–30,Graduate+,Employed
+281,Female,41-50,High School,Employed
+282,Female,41-50,Undergraduate,Uninvolved
+283,Female,41-50,Undergraduate,Employed
+284,Female,31–40,Undergraduate,Employed
+285,Male,31–40,Undergraduate,Employed
+286,Female,31–40,Undergraduate,Uninvolved
+287,Male,41-50,Graduate+,Employed
+288,Male,41-50,Undergraduate,Employed
+289,Male,Over 50,Undergraduate,Employed
+290,Male,Over 50,Undergraduate,Employed
+291,Female,18–30,Graduate+,Other
+292,Male,41-50,Graduate+,Other
+293,Male,41-50,Graduate+,Employed
+294,Male,18–30,Undergraduate,Other
+295,Female,31–40,High School,Student
+296,Female,18–30,Undergraduate,Uninvolved
+297,Female,41-50,Undergraduate,Employed
+298,Female,41-50,High School,Employed
+299,Male,41-50,Undergraduate,Employed
+300,Male,31–40,Undergraduate,Student
+301,Female,31–40,Undergraduate,Employed
+302,Male,18–30,Graduate+,Employed
+303,Male,18–30,Undergraduate,Employed
+304,Male,41-50,High School,Student
+305,Female,41-50,Graduate+,Employed
+306,Female,41-50,Undergraduate,Student
+307,Male,41-50,Graduate+,Other
+308,Female,31–40,Undergraduate,Employed
+309,Female,31–40,Undergraduate,Student
+310,Female,41-50,Graduate+,Employed
+311,Female,41-50,Graduate+,Uninvolved
+312,Female,18–30,Graduate+,Employed
+313,Male,31–40,Undergraduate,Student
+314,Female,18–30,Undergraduate,Student
+315,Male,41-50,Undergraduate,Uninvolved
+316,Male,31–40,High School,Student
+317,Female,18–30,Graduate+,Employed
+318,Male,31–40,Undergraduate,Student
+319,Male,31–40,Graduate+,Uninvolved
+320,Male,18–30,Undergraduate,Employed
+321,Female,18–30,Undergraduate,Employed
+322,Female,31–40,Undergraduate,Uninvolved
+323,Male,31–40,Graduate+,Student
+324,Female,31–40,Graduate+,Student
+325,Female,31–40,Graduate+,Employed
+326,Female,41-50,Graduate+,Student
+327,Female,31–40,Graduate+,Employed
+328,Male,31–40,Graduate+,Student
+329,Male,41-50,Undergraduate,Employed
+330,Female,31–40,Undergraduate,Student
+331,Female,18–30,Undergraduate,Other
+332,Male,Over 50,Graduate+,Employed
+333,Male,31–40,Graduate+,Other
+334,Female,31–40,High School,Employed
+335,Male,31–40,Graduate+,Uninvolved
+336,Female,18–30,Graduate+,Student
+337,Female,18–30,Undergraduate,Employed
+338,Male,Over 50,Undergraduate,Student
+339,Male,18–30,Graduate+,Uninvolved
+340,Female,31–40,High School,Employed
+341,Female,18–30,Graduate+,Employed
+342,Male,31–40,Undergraduate,Student
+343,Female,41-50,Graduate+,Student
+344,Male,18–30,Graduate+,Student
+345,Female,31–40,Graduate+,Student
+346,Male,31–40,Undergraduate,Employed
+347,Male,18–30,Graduate+,Student
+348,Male,31–40,Graduate+,Employed
+349,Female,41-50,Undergraduate,Employed
+350,Female,41-50,Graduate+,Employed
+351,Male,18–30,High School,Employed
+352,Female,41-50,Undergraduate,Employed
+353,Male,31–40,Undergraduate,Employed
+354,Male,18–30,Undergraduate,Student
+355,Female,31–40,High School,Employed
+356,Female,41-50,Graduate+,Employed
+357,Male,31–40,Undergraduate,Employed
+358,Female,18–30,Graduate+,Employed
+359,Female,31–40,High School,Employed
+360,Male,18–30,Undergraduate,Employed
+361,Male,18–30,Undergraduate,Student
+362,Female,18–30,Graduate+,Student
+363,Male,18–30,Undergraduate,Student
+364,Male,18–30,Undergraduate,Employed
+365,Female,18–30,Graduate+,Employed
+366,Male,31–40,Undergraduate,Uninvolved
+367,Male,18–30,Undergraduate,Employed
+368,Female,18–30,High School,Employed
+369,Female,41-50,Graduate+,Employed
+370,Male,31–40,High School,Employed
+371,Male,31–40,Graduate+,Employed
+372,Female,18–30,Undergraduate,Employed
+373,Female,18–30,Graduate+,Employed
+374,Female,Over 50,Graduate+,Employed
+375,Female,18–30,Graduate+,Student
+376,Male,18–30,Undergraduate,Student
+377,Female,18–30,Graduate+,Student
+378,Female,18–30,Undergraduate,Student
+379,Male,18–30,Undergraduate,Other
+380,Female,31–40,Undergraduate,Employed
+381,Male,18–30,Graduate+,Employed
+382,Female,18–30,Graduate+,Employed
+383,Female,31–40,Graduate+,Student
+384,Female,31–40,Undergraduate,Uninvolved
+385,Male,Over 50,Undergraduate,Employed
+386,Male,31–40,Graduate+,Uninvolved
+387,Female,31–40,Undergraduate,Employed
+388,Male,18–30,Undergraduate,Uninvolved
+389,Male,41-50,Undergraduate,Employed
+390,Male,41-50,Undergraduate,Employed
+391,Male,18–30,Undergraduate,Employed
+392,Male,18–30,Undergraduate,Employed
+393,Male,41-50,High School,Employed
+394,Female,31–40,High School,Employed
+395,Female,18–30,Graduate+,Student
+396,Male,18–30,Undergraduate,Employed
+397,Female,18–30,Undergraduate,Employed
+398,Female,31–40,Graduate+,Student
+399,Female,31–40,Undergraduate,Student
+400,Female,18–30,Graduate+,Employed
+401,Male,31–40,Graduate+,Employed
+402,Female,31–40,High School,Employed
+403,Female,Over 50,Undergraduate,Employed
+404,Male,18–30,Graduate+,Student
+405,Male,31–40,Graduate+,Employed
+406,Female,41-50,Undergraduate,Employed
+407,Female,31–40,Undergraduate,Student
+408,Female,31–40,Undergraduate,Employed
+409,Female,18–30,Graduate+,Employed
+410,Female,31–40,Undergraduate,Employed
+411,Female,31–40,Graduate+,Other
+412,Male,18–30,Undergraduate,Employed
+413,Female,18–30,Undergraduate,Student
+414,Female,18–30,Undergraduate,Employed
+415,Male,Over 50,Undergraduate,Employed
+416,Male,18–30,Undergraduate,Student
+417,Male,18–30,Undergraduate,Other
+418,Male,18–30,Undergraduate,Student
+419,Female,18–30,Graduate+,Student
+420,Female,41-50,Undergraduate,Uninvolved
+421,Female,31–40,High School,Employed
+422,Female,31–40,Graduate+,Employed
+423,Female,31–40,Graduate+,Student
+424,Female,31–40,Graduate+,Employed
+425,Male,18–30,Graduate+,Student
+426,Female,31–40,Undergraduate,Uninvolved
+427,Male,31–40,Undergraduate,Employed
+428,Male,31–40,Graduate+,Employed
+429,Female,31–40,Graduate+,Student
+430,Male,18–30,Undergraduate,Employed
+431,Female,18–30,Graduate+,Student
+432,Male,18–30,Undergraduate,Employed
+433,Female,31–40,Undergraduate,Student
+434,Male,31–40,Undergraduate,Employed
+435,Female,18–30,Undergraduate,Student
+436,Female,41-50,Undergraduate,Employed
+437,Female,31–40,High School,Employed
+438,Female,18–30,Graduate+,Employed
+439,Female,18–30,Undergraduate,Student
+440,Male,18–30,Undergraduate,Uninvolved
+441,Male,18–30,Graduate+,Employed
+442,Male,18–30,Graduate+,Employed
+443,Female,18–30,Graduate+,Employed
+444,Male,18–30,Graduate+,Student
+445,Female,18–30,Graduate+,Student
+446,Female,41-50,Undergraduate,Employed
+447,Male,18–30,High School,Employed
+448,Male,31–40,Undergraduate,Employed
+449,Female,31–40,Undergraduate,Employed
+450,Male,41-50,Undergraduate,Employed
+451,Female,18–30,Graduate+,Other
+452,Female,18–30,Undergraduate,Employed
+453,Female,41-50,High School,Student
+454,Female,41-50,Undergraduate,Employed
